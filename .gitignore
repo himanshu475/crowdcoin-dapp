@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Next.js Build Output
+.next/
+out/
+
+# Environment Variables (CRITICAL: Do not delete this line!)
+.env
+.env.local
+.env.production
+
+# Hardhat/Foundry (If you are using them)
+cache/
+artifacts/
